@@ -1,0 +1,12 @@
+
+.idea/
+
+__pycache__/
+
+data/
+dotenv/
+logs/
+temp/
+trainede_models/
+
+

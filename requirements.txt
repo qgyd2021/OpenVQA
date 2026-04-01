@@ -1,0 +1,11 @@
+python-dotenv
+transformers
+torch
+torchvision
+Pillow
+matplotlib
+requests
+tiktoken
+einops
+transformers_stream_generator
+accelerate
