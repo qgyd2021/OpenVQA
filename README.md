@@ -33,3 +33,28 @@ Qwen/Qwen-VL-Chat
 
 
 ```
+
+
+
+
+
+
+```text
+
+docker run -itd \
+--name python312 \
+--gpus all \
+-v /home/honeytian/PycharmProjects/:/home/honeytian/PycharmProjects/ \
+python:3.12 bash
+
+
+
+pip3 install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+
+```
+
+
+
+
+

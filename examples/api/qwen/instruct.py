@@ -5,6 +5,10 @@ https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct
 """
 import argparse
 import os
+import sys
+
+pwd = os.path.abspath(os.path.dirname(__file__))
+sys.path.append(os.path.join(pwd, "../../../"))
 
 os.environ["HF_ENDPOINT"] = "https://hf-mirror.com"
 
